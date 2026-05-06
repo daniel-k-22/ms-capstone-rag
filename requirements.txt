@@ -1,0 +1,17 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+pyarrow>=17.0
+openpyxl>=3.1
+duckdb>=1.1
+scikit-learn>=1.5
+sentence-transformers>=3.0
+chromadb>=0.5
+fastapi>=0.115
+uvicorn>=0.30
+streamlit>=1.38
+pydantic>=2.8
+pytest>=8.3
+requests>=2.32
+
