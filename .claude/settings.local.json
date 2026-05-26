@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -c ' *)",
+      "Bash(PYTHONPATH=$\\(pwd\\) .venv/bin/jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=120 notebooks/evaluation_report.ipynb --output notebooks/evaluation_report.ipynb)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(PYTHONPATH=$\\(pwd\\) .venv/bin/jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=180 notebooks/evaluation_report.ipynb --output notebooks/evaluation_report.ipynb)",
+      "Bash(python3 -c ' *)",
+      "Bash(PYTHONPATH=$\\(pwd\\) .venv/bin/jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=600 notebooks/evaluation_report.ipynb --output notebooks/evaluation_report.ipynb)",
+      "Bash(PYTHONPATH=$\\(pwd\\) .venv/bin/jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=600 --output evaluation_report.ipynb notebooks/evaluation_report.ipynb)",
+      "Bash(find /Users/daniel22/Desktop -name \"*.pptx\" 2>/dev/null)",
+      "Read(//Users/daniel22/Desktop/**)",
+      "Bash(ls /tmp/build_ppt.py 2>/dev/null && echo \"exists\" || echo \"missing\")",
+      "Read(//private/tmp/**)",
+      "Bash(.venv/bin/python /tmp/build_ppt.py)",
+      "Bash(.venv/bin/python -)",
+      "Bash(.venv/bin/python /tmp/build_ppt_v2.py)",
+      "Bash(.venv/bin/python /tmp/build_ppt_v3.py)",
+      "Bash(sed -i '' 's/✅ H1 Supported/H1 Supported ✓/g; s/✅ H1 Strongly Supported/H1 STRONGLY Supported/g' /tmp/build_ppt_v3.py)",
+      "Bash(python3 -)",
+      "Bash(.venv/bin/python /tmp/build_ppt_v4.py)",
+      "Bash(python /tmp/build_ppt_v4.py)"
+    ]
+  }
+}

@@ -9,3 +9,6 @@ data/feedback.duckdb
 data/feedback.sqlite
 data/supply_chain.duckdb
 *.log
+.DS_Store
+.env
+.claude/
